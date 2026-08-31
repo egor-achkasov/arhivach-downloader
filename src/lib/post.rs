@@ -82,7 +82,7 @@ impl Post {
             || scraper::Selector::parse("div.post_head").unwrap()
         );
         static SEL_POST_IMAGE_BLOCK: std::sync::LazyLock<scraper::Selector> = std::sync::LazyLock::new(
-            || scraper::Selector::parse("span.post_comment").unwrap()
+            || scraper::Selector::parse("div.post_comment").unwrap()
         );
 
         let post_head = node
